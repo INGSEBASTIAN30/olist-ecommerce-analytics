@@ -1,0 +1,25 @@
+# Datos crudos y archivos locales (NO se suben al repositorio)
+data/*.csv
+data/*.zip
+data/*.parquet
+data/*.duckdb
+data/*.duckdb.wal
+data/*.db
+
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secretos y configuración local
+.env
+*.local.sql
+
+# Sistema operativo / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*.log

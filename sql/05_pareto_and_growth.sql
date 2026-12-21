@@ -1,0 +1,11 @@
+-- ============================================================================
+-- 05_pareto_and_growth.sql
+-- Objetivo: Aplicar window functions (LAG, SUM() OVER, RANK/ROW_NUMBER) para
+--           medir crecimiento MoM, concentración Pareto 80/20 y recompra.
+-- ============================================================================
+
+-- TODO (Semana 4 - Jueves y Viernes):
+-- 1. Crecimiento mensual (MoM %) de GMV y pedidos usando LAG().
+-- 2. Pareto 80/20 de categorías y vendedores usando SUM() OVER (ORDER BY ...).
+-- 3. Recompra preliminar por customer_unique_id: 1 compra vs 2+ compras y
+--    días (promedio/mediana) entre 1.a y 2.a compra.

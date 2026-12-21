@@ -1,0 +1,12 @@
+-- ============================================================================
+-- 02_data_quality_audit.sql
+-- Objetivo: Auditar duplicados, valores nulos, integridad referencial
+--           (anti-joins) y anomalías lógicas de fechas/precios.
+-- ============================================================================
+
+-- TODO (Semana 2 - Jueves y Viernes):
+-- 1. Duplicados en PKs esperadas (orders, customers, products, order_reviews).
+-- 2. Integridad referencial: pedidos sin pagos, pedidos sin ítems, ítems sin producto.
+-- 3. Fechas imposibles (entrega < compra, envío < aprobación, etc.).
+-- 4. Precios o fletes <= 0.
+-- 5. Nulos en columnas críticas y categorías sin traducción PT -> EN.

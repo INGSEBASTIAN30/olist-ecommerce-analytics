@@ -1,0 +1,11 @@
+-- ============================================================================
+-- 03_kpi_overview.sql
+-- Objetivo: Construir KPIs mensuales con CTEs limpias y sin inflación por JOIN.
+-- Regla clave: En Olist customer_id cambia por pedido -> usa customer_unique_id.
+-- ============================================================================
+
+-- TODO (Semana 3 - Viernes):
+-- 1. Evolución mensual de pedidos entregados, GMV, ticket promedio (AOV).
+-- 2. Costo promedio/mediana del flete como % del valor del pedido.
+-- 3. Tasa mensual de entrega tardía (real > estimada).
+-- 4. Validación cruzada: los totales deben coincidir con 01_load_and_profile.sql.
